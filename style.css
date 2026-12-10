@@ -1,0 +1,137 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:border-box;
+}
+
+html,body{
+    min-height:100vh;
+    min-height:100dvh;
+    width:100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+#header{
+    background-color: rgb(112, 112, 209);
+    color: white;
+    height: 60px;
+}
+#header h1{
+text-align: center;
+}
+#main{
+    flex: 1;
+    background-color: rgb(122, 216, 172);
+    padding: 30px;
+}
+
+#move{
+display: flex;
+flex-direction: row-reverse;
+text-align: center;
+}
+#h2{
+color: aliceblue;
+display: flex;
+flex-direction: column;
+justify-content: space-evenly;
+align-items: center;
+/* border: 2px solid white; */
+border-radius: 10%;
+}
+#h2 h2{
+    background-color:rgb(122, 216, 172) ;
+    padding: 20px;
+    border: 5px solid white ;
+    width: 310px;
+}
+
+#main #rock{
+background-color : rgb(155, 58, 13);
+}
+
+#main #paper{
+background-color : rgb(44, 105, 47);
+}
+
+#main #scissors{
+background-color : rgba(119, 146, 196, 0.63);
+}
+
+#main .box{
+    cursor: pointer;
+    margin: 30px;
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: 2px solid white;
+}
+#rock:hover{
+    color: black;
+    border:2px solid rgb(80, 79, 79);
+}
+#paper:hover{
+    color: black;
+    border:2px solid rgb(80, 77, 77);
+}
+#scissors:hover{
+    color: black;
+    border:2px solid rgb(77, 78, 82);
+}
+
+#Score{
+color: azure;
+text-align: center;
+padding-top: 10px;
+padding-bottom: 10px;
+
+}
+
+.p_score{
+border: 2px solid white;
+color: aliceblue;
+}
+
+#footer{
+    height:60px;
+    background-color: rgb(18, 110, 53);
+}
+@media (min-width : 700px) {
+    #move{
+        flex-direction:column;
+    }
+ #your_moves{
+    display: flex;
+    justify-content: space-evenly;
+
+    }
+}
+@media (min-width : 250px) and (max-width : 600px ) {
+    #move{
+        flex-direction:column;
+    }
+ #your_moves{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    }
+    #main .box{
+        height: 80px;
+        width: 80px;
+        margin: 10px;
+    }
+    #main .box h1 {
+        font-size: 16px;
+    }
+    h2{
+        width: auto;
+        font-size: medium;
+    }
+}
