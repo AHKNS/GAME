@@ -78,6 +78,7 @@ console.log( "computer = " , comp);
 
 if(user === comp){
     draw();
+    showChoce(user , comp);
 }else{
     let player_win = true ;
     if(user === "rock"){
